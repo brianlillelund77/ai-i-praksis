@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Digitale værktøjer til bogen AI i praksis – Fra bruger til kompetent AI-bruger.">
+<title>AI i praksis – Digitale værktøjer</title>
+<style>
+:root{--g:#102E25;--o:#CD6844;--ink:#202a25;--muted:#64716b;--line:#dce4df;--pale:#f3f6f3;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f8f6;color:var(--ink);font:16px/1.6 system-ui,Arial,sans-serif}
+header{background:var(--g);color:#fff;padding:42px 20px 46px}
+.wrap{max-width:980px;margin:auto;padding:0 20px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-size:13px;letter-spacing:.08em;font-weight:700;color:#e5eee9}
+.lang{display:flex;gap:8px}
+.lang button{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer}
+.lang button.active{background:#fff;color:var(--g);font-weight:700}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:34px 0 12px}
+header p{max-width:720px;color:#e5eee9;font-size:18px;margin:0}
+main{max-width:980px;margin:0 auto;padding:34px 20px 56px}
+.intro{background:#fff;border-left:5px solid var(--o);padding:18px 22px;border-radius:6px;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;min-height:260px}
+.number{color:var(--o);font-size:13px;font-weight:800;letter-spacing:.08em}
+h2{color:var(--g);font-size:21px;margin:8px 0}
+.card p{color:var(--muted);margin:0 0 22px;flex:1}
+a.button{display:inline-block;text-align:center;text-decoration:none;background:var(--g);color:#fff;padding:11px 16px;border-radius:9px;font-weight:700}
+a.button:hover{background:#1b493b}
+.note{margin-top:26px;color:var(--muted);font-size:14px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 28px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.card{min-height:0}header{padding-top:30px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">AI I PRAKSIS · DIGITALE VÆRKTØJER</div>
+      <div class="lang" aria-label="Vælg sprog">
+        <button id="daBtn" class="active" type="button">Dansk</button>
+        <button id="enBtn" type="button">English</button>
+      </div>
+    </div>
+    <h1 id="pageTitle">Digitale værktøjer til AI i praksis</h1>
+    <p id="pageLead">Brug værktøjerne som praktiske hjælpemidler, mens du arbejder med bogens metoder og øvelser.</p>
+  </div>
+</header>
+<main>
+  <div class="intro" id="intro"><strong>Kom godt i gang</strong><br>Vælg det værktøj, du vil arbejde med. Alle tre værktøjer åbner direkte i din browser.</div>
+  <section class="grid" aria-label="Digitale værktøjer">
+    <article class="card">
+      <div class="number">01</div>
+      <h2>Prompt Builder</h2>
+      <p id="desc1">Opbyg en tydelig og gennemarbejdet prompt ved hjælp af de ni prompt-elementer.</p>
+      <a class="button" id="link1" href="https://brianlillelund77.github.io/prompt-builder/">Åbn Prompt Builder</a>
+    </article>
+    <article class="card">
+      <div class="number">02</div>
+      <h2>Prompt Quality Checklist</h2>
+      <p id="desc2">Gennemgå kvaliteten af din prompt, dit informationsgrundlag og AI'ens resultat.</p>
+      <a class="button" id="link2" href="https://brianlillelund77.github.io/prompt-builder/checklist/">Åbn checklist</a>
+    </article>
+    <article class="card">
+      <div class="number">03</div>
+      <h2>Iterative Prompting</h2>
+      <p id="desc3">Arbejd i gentagne runder med prompt, resultat, evaluering og justering.</p>
+      <a class="button" id="link3" href="https://brianlillelund77.github.io/prompt-builder/iterative/">Åbn Iterative Prompting</a>
+    </article>
+  </section>
+  <p class="note" id="note">Værktøjerne gemmer dit arbejde lokalt i browseren, hvor det er relevant. Husk at eksportere dit arbejde, hvis du vil flytte det til en anden enhed eller browser.</p>
+</main>
+<footer id="footer">AI i praksis – Fra bruger til kompetent AI-bruger · Brian Lillelund</footer>
+<script>
+const copy={
+ da:{
+  title:"Digitale værktøjer til AI i praksis",
+  lead:"Brug værktøjerne som praktiske hjælpemidler, mens du arbejder med bogens metoder og øvelser.",
+  intro:"<strong>Kom godt i gang</strong><br>Vælg det værktøj, du vil arbejde med. Alle tre værktøjer åbner direkte i din browser.",
+  d1:"Opbyg en tydelig og gennemarbejdet prompt ved hjælp af de ni prompt-elementer.",
+  d2:"Gennemgå kvaliteten af din prompt, dit informationsgrundlag og AI'ens resultat.",
+  d3:"Arbejd i gentagne runder med prompt, resultat, evaluering og justering.",
+  b1:"Åbn Prompt Builder",b2:"Åbn checklist",b3:"Åbn Iterative Prompting",
+  note:"Værktøjerne gemmer dit arbejde lokalt i browseren, hvor det er relevant. Husk at eksportere dit arbejde, hvis du vil flytte det til en anden enhed eller browser."
+ },
+ en:{
+  title:"Digital tools for AI in Practice",
+  lead:"Use these tools as practical companions while working through the methods and exercises in the book.",
+  intro:"<strong>Get started</strong><br>Choose the tool you want to use. Each tool opens directly in your browser.",
+  d1:"Build a clear, well-structured prompt using the nine prompt elements.",
+  d2:"Review the quality of your prompt, input information and AI output.",
+  d3:"Work through repeated cycles of prompting, results, evaluation and adjustment.",
+  b1:"Open Prompt Builder",b2:"Open Checklist",b3:"Open Iterative Prompting",
+  note:"Where applicable, the tools save your work locally in your browser. Export your work if you want to move it to another device or browser."
+ }
+};
+function setLang(lang){
+ const c=copy[lang];document.documentElement.lang=lang;
+ document.getElementById("pageTitle").textContent=c.title;
+ document.getElementById("pageLead").textContent=c.lead;
+ document.getElementById("intro").innerHTML=c.intro;
+ ["d1","d2","d3"].forEach((k,i)=>document.getElementById("desc"+(i+1)).textContent=c[k]);
+ ["b1","b2","b3"].forEach((k,i)=>document.getElementById("link"+(i+1)).textContent=c[k]);
+ document.getElementById("note").textContent=c.note;
+ document.getElementById("daBtn").classList.toggle("active",lang==="da");
+ document.getElementById("enBtn").classList.toggle("active",lang==="en");
+}
+document.getElementById("daBtn").addEventListener("click",()=>setLang("da"));
+document.getElementById("enBtn").addEventListener("click",()=>setLang("en"));
+</script>
+</body>
+</html>
